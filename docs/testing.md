@@ -1,0 +1,11 @@
+# Test checklist
+- [ ] Open index.html in a modern browser or local static server.
+- [ ] Start Stage 1 and move in both directions.
+- [ ] Jump onto each terrace platform.
+- [ ] Pulse each lock until its progress reaches the requirement.
+- [ ] Touch the exit after all locks open.
+- [ ] Start Stage 2 and verify the faster runoff.
+- [ ] Verify every third successful pulse reverses conveyor directions.
+- [ ] Confirm runoff and falling trigger a loss state.
+- [ ] Confirm Restart resets the current stage.
+- [ ] Toggle sound and verify the label and button state update.
