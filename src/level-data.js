@@ -1,0 +1,4 @@
+export const LEVELS=[
+ {name:'Level 1 · Calm terraces',start:{x:55,y:420},exit:{x:875,y:390},runoffRate:.035,platforms:[{x:0,y:480,w:960,h:60},{x:180,y:405,w:150,h:18},{x:390,y:345,w:150,h:18},{x:620,y:410,w:150,h:18}],sluices:[{x:230,y:365,w:44,h:40,required:2,label:'North lock'},{x:440,y:305,w:44,h:40,required:3,label:'Upper lock'}],conveyors:[]},
+ {name:'Level 2 · Rising monsoon',start:{x:45,y:420},exit:{x:880,y:350},runoffRate:.075,platforms:[{x:0,y:480,w:960,h:60},{x:150,y:400,w:145,h:18},{x:350,y:330,w:145,h:18},{x:560,y:400,w:145,h:18},{x:760,y:315,w:150,h:18}],sluices:[{x:195,y:360,w:44,h:40,required:3,label:'East lock'},{x:395,y:290,w:44,h:40,required:3,label:'Ridge lock'},{x:610,y:360,w:44,h:40,required:4,label:'West lock'}],conveyors:[{x:150,y:380,w:145,h:20,dir:1},{x:560,y:380,w:145,h:20,dir:-1}]}
+];
