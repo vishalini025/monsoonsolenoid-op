@@ -1,0 +1,8 @@
+{
+  "name": "monsoon-solenoid",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A two-stage monsoon-themed HTML5 Canvas platformer",
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
