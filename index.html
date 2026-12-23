@@ -1,25 +1,23 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#102a2a">
-  <meta name="description" content="A rhythmic monsoon-themed 2D platformer.">
-  <title>Monsoon Solenoid</title>
-  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102a2a"><meta name="description" content="A rhythmic monsoon-themed 2D platformer.">
+  <title>Monsoon Solenoid</title><link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <main class="shell">
-    <header class="topbar"><div><span class="eyebrow">G1701 · PLATFORMER</span><h1>Monsoon Solenoid</h1></div><button id="soundButton" class="small-button" aria-pressed="true">Sound: on</button></header>
-    <section class="game-card" aria-label="Game">
-      <div class="game-meta"><span id="levelName">Level 1 · Calm terraces</span><span id="status">Ready</span></div>
-      <canvas id="game" width="960" height="540" aria-label="Monsoon Solenoid game canvas"></canvas>
-      <div class="game-actions"><button id="startButton">Start game</button><button id="restartButton" class="secondary">Restart</button><span id="message" role="status">Pulse the solenoid to release the pin-locks.</span></div>
-    </section>
-    <section class="instructions"><h2>How to play</h2><p><b>Move:</b> A / D or ← / → &nbsp; <b>Jump:</b> W / ↑ / Space &nbsp; <b>Pulse:</b> E or click a sluice</p><p>Activate locks in rhythm. Every third pulse reverses nearby conveyors in Level 2. Avoid the rising runoff and reach the exit.</p></section>
-    <footer>Built for G1701 · Two stages · Keyboard and mouse controls</footer>
-  </main>
-  <script type="module" src="./src/main.js"></script>
-</body>
-</html>
+<main class="shell">
+<header class="topbar"><div><span class="eyebrow">G1701 · PLATFORMER</span><h1>Monsoon Solenoid</h1></div><button id="soundButton" class="small-button" aria-pressed="true">Sound: on</button></header>
+<section class="game-card" aria-label="Game">
+<div class="game-meta"><span id="levelName">Level 1 · Calm terraces</span><span id="status">Ready</span></div>
+<canvas id="game" width="960" height="540" aria-label="Monsoon Solenoid game canvas"></canvas>
+<div class="game-actions"><button id="startButton">Start game</button><button id="restartButton" class="secondary">Restart</button><span id="message" role="status">Move close to a solenoid and pulse it.</span></div>
+<div class="touch-controls" aria-label="Touch controls">
+<button id="leftButton" class="secondary" aria-label="Move left">◀</button><button id="rightButton" class="secondary" aria-label="Move right">▶</button><button id="jumpButton" aria-label="Jump">Jump</button><button id="pulseButton" aria-label="Pulse solenoid">Pulse</button>
+</div>
+</section>
+<section class="instructions"><h2>How to play</h2><p><b>Move:</b> A / D or ← / → &nbsp; <b>Jump:</b> W / ↑ / Space &nbsp; <b>Pulse:</b> E or tap Pulse</p><p>Open every lock, then reach the exit flag. In Level 2, every third successful lock reverses the conveyors. Stay ahead of the rising runoff.</p></section>
+<footer>G1701 · Two stages · Keyboard, mouse and touch controls</footer>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body></html>
